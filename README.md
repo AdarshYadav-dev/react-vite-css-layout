@@ -1,9 +1,9 @@
-# React + Vite CSS Layout
+# React and Vite CSS Layout
 
-A simple React + Vite project demonstrating multiple styled sections using **plain CSS** instead of Tailwind.  
+A simple React and Vite project demonstrating multiple styled sections using **plain CSS** instead of Tailwind.  
 Built to practice clean component structure and layout styling.
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites  
 - Node.js (v14+ recommended)  
